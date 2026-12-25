@@ -1,5 +1,5 @@
 // 오프라인 캐시 v2 (cache-first: 비행기 모드에서 바로 열림)
-const CACHE = 'haru-princess-battery-offline-v2';
+const CACHE = 'haru-princess-battery-offline-v3';
 const ASSETS = ["./", "index.html", "manifest.webmanifest", "icon.svg"];
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
