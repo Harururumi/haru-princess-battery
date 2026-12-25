@@ -1,0 +1,20 @@
+{
+  "name": "공주님 배터리",
+  "short_name": "공주 배터리",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f9a8d4",
+  "theme_color": "#f9a8d4",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
